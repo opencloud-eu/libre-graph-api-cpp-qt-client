@@ -285,6 +285,8 @@ client/OAIUserApi.cpp
 client/OAIUserApi.h
 client/OAIUserAppRoleAssignmentApi.cpp
 client/OAIUserAppRoleAssignmentApi.h
+client/OAIUserDriveApi.cpp
+client/OAIUserDriveApi.h
 client/OAIUserPhotoApi.cpp
 client/OAIUserPhotoApi.h
 client/OAIUserTeamworkApi.cpp

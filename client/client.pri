@@ -141,6 +141,7 @@ HEADERS += \
     $${PWD}/OAITagsApi.h \
     $${PWD}/OAIUserApi.h \
     $${PWD}/OAIUserAppRoleAssignmentApi.h \
+    $${PWD}/OAIUserDriveApi.h \
     $${PWD}/OAIUserPhotoApi.h \
     $${PWD}/OAIUserTeamworkApi.h \
     $${PWD}/OAIUsersApi.h \
@@ -295,6 +296,7 @@ SOURCES += \
     $${PWD}/OAITagsApi.cpp \
     $${PWD}/OAIUserApi.cpp \
     $${PWD}/OAIUserAppRoleAssignmentApi.cpp \
+    $${PWD}/OAIUserDriveApi.cpp \
     $${PWD}/OAIUserPhotoApi.cpp \
     $${PWD}/OAIUserTeamworkApi.cpp \
     $${PWD}/OAIUsersApi.cpp \

@@ -164,6 +164,7 @@ add_library(client
     OAITagsApi.cpp
     OAIUserApi.cpp
     OAIUserAppRoleAssignmentApi.cpp
+    OAIUserDriveApi.cpp
     OAIUserPhotoApi.cpp
     OAIUserTeamworkApi.cpp
     OAIUsersApi.cpp
@@ -329,6 +330,7 @@ set(HEADER
     OAITagsApi.h
     OAIUserApi.h
     OAIUserAppRoleAssignmentApi.h
+    OAIUserDriveApi.h
     OAIUserPhotoApi.h
     OAIUserTeamworkApi.h
     OAIUsersApi.h
