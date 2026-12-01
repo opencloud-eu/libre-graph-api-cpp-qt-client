@@ -80,6 +80,7 @@ add_library(client
     OAIGroup.cpp
     OAIGuestLinkError.cpp
     OAIGuestLinkRenewRequest.cpp
+    OAIGuestLinkRenewResponse.cpp
     OAIGuestLinkSessionResponse.cpp
     OAIGuestLinkVerifyPinRequest.cpp
     OAIGuestLinkVerifyTokenRequest.cpp
@@ -246,6 +247,7 @@ set(HEADER
     OAIGroup.h
     OAIGuestLinkError.h
     OAIGuestLinkRenewRequest.h
+    OAIGuestLinkRenewResponse.h
     OAIGuestLinkSessionResponse.h
     OAIGuestLinkVerifyPinRequest.h
     OAIGuestLinkVerifyTokenRequest.h

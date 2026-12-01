@@ -56,6 +56,7 @@ HEADERS += \
     $${PWD}/OAIGroup.h \
     $${PWD}/OAIGuestLinkError.h \
     $${PWD}/OAIGuestLinkRenewRequest.h \
+    $${PWD}/OAIGuestLinkRenewResponse.h \
     $${PWD}/OAIGuestLinkSessionResponse.h \
     $${PWD}/OAIGuestLinkVerifyPinRequest.h \
     $${PWD}/OAIGuestLinkVerifyTokenRequest.h \
@@ -211,6 +212,7 @@ SOURCES += \
     $${PWD}/OAIGroup.cpp \
     $${PWD}/OAIGuestLinkError.cpp \
     $${PWD}/OAIGuestLinkRenewRequest.cpp \
+    $${PWD}/OAIGuestLinkRenewResponse.cpp \
     $${PWD}/OAIGuestLinkSessionResponse.cpp \
     $${PWD}/OAIGuestLinkVerifyPinRequest.cpp \
     $${PWD}/OAIGuestLinkVerifyTokenRequest.cpp \

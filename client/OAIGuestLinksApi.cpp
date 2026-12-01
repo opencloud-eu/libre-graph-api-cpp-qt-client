@@ -321,13 +321,14 @@ void OAIGuestLinksApi::renewGuestLinkCallback(OAIHttpRequestWorker *worker) {
     if (worker->error_type != QNetworkReply::NoError) {
         error_str = QString("%1, %2").arg(worker->error_str, QString(worker->response));
     }
+    OAIGuestLinkRenewResponse output(QString(worker->response));
     worker->deleteLater();
 
     if (worker->error_type == QNetworkReply::NoError) {
-        emit renewGuestLinkSignal();
-        emit renewGuestLinkSignalFull(worker);
+        emit renewGuestLinkSignal(output);
+        emit renewGuestLinkSignalFull(worker, output);
     } else {
-        emit renewGuestLinkSignalE(error_type, error_str);
+        emit renewGuestLinkSignalE(output, error_type, error_str);
         emit renewGuestLinkSignalEFull(worker, error_type, error_str);
     }
 }

@@ -23,6 +23,7 @@
 
 #include "OAIGuestLinkError.h"
 #include "OAIGuestLinkRenewRequest.h"
+#include "OAIGuestLinkRenewResponse.h"
 #include "OAIGuestLinkSessionResponse.h"
 #include "OAIGuestLinkVerifyPinRequest.h"
 #include "OAIGuestLinkVerifyTokenRequest.h"
@@ -115,17 +116,17 @@ private:
 signals:
 
     void logoutGuestLinkSignal();
-    void renewGuestLinkSignal();
+    void renewGuestLinkSignal(OAIGuestLinkRenewResponse summary);
     void verifyGuestLinkPinSignal(OAIGuestLinkSessionResponse summary);
     void verifyGuestLinkTokenSignal(OAIGuestLinkSessionResponse summary);
 
     void logoutGuestLinkSignalFull(OAIHttpRequestWorker *worker);
-    void renewGuestLinkSignalFull(OAIHttpRequestWorker *worker);
+    void renewGuestLinkSignalFull(OAIHttpRequestWorker *worker, OAIGuestLinkRenewResponse summary);
     void verifyGuestLinkPinSignalFull(OAIHttpRequestWorker *worker, OAIGuestLinkSessionResponse summary);
     void verifyGuestLinkTokenSignalFull(OAIHttpRequestWorker *worker, OAIGuestLinkSessionResponse summary);
 
     void logoutGuestLinkSignalE(QNetworkReply::NetworkError error_type, QString error_str);
-    void renewGuestLinkSignalE(QNetworkReply::NetworkError error_type, QString error_str);
+    void renewGuestLinkSignalE(OAIGuestLinkRenewResponse summary, QNetworkReply::NetworkError error_type, QString error_str);
     void verifyGuestLinkPinSignalE(OAIGuestLinkSessionResponse summary, QNetworkReply::NetworkError error_type, QString error_str);
     void verifyGuestLinkTokenSignalE(OAIGuestLinkSessionResponse summary, QNetworkReply::NetworkError error_type, QString error_str);
 

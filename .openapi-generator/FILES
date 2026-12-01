@@ -136,6 +136,8 @@ client/OAIGuestLinkError.cpp
 client/OAIGuestLinkError.h
 client/OAIGuestLinkRenewRequest.cpp
 client/OAIGuestLinkRenewRequest.h
+client/OAIGuestLinkRenewResponse.cpp
+client/OAIGuestLinkRenewResponse.h
 client/OAIGuestLinkSessionResponse.cpp
 client/OAIGuestLinkSessionResponse.h
 client/OAIGuestLinkVerifyPinRequest.cpp
