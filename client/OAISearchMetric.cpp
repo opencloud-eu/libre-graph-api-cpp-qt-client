@@ -34,6 +34,10 @@ class OAISearchMetricPrivate {
      double value;
      bool value_isSet;
      bool value_isValid;
+
+     QDateTime value_date_time;
+     bool value_date_time_isSet;
+     bool value_date_time_isValid;
 };
 
 OAISearchMetric::OAISearchMetric()
@@ -66,6 +70,9 @@ void OAISearchMetric::initializeModel() {
 
         d->value_isSet = false;
         d->value_isValid = false;
+
+        d->value_date_time_isSet = false;
+        d->value_date_time_isValid = false;
     }
 }
 
@@ -86,6 +93,9 @@ void OAISearchMetric::fromJsonObject(QJsonObject json) {
 
     d->value_isValid = ::OpenAPI::fromJsonValue(d->value, json[QString("value")]);
     d->value_isSet = !json[QString("value")].isNull() && d->value_isValid;
+
+    d->value_date_time_isValid = ::OpenAPI::fromJsonValue(d->value_date_time, json[QString("valueDateTime")]);
+    d->value_date_time_isSet = !json[QString("valueDateTime")].isNull() && d->value_date_time_isValid;
 }
 
 QString OAISearchMetric::asJson() const {
@@ -106,6 +116,9 @@ QJsonObject OAISearchMetric::asJsonObject() const {
     }
     if (d->value_isSet) {
         obj.insert(QString("value"), ::OpenAPI::toJsonValue(d->value));
+    }
+    if (d->value_date_time_isSet) {
+        obj.insert(QString("valueDateTime"), ::OpenAPI::toJsonValue(d->value_date_time));
     }
     return obj;
 }
@@ -174,6 +187,38 @@ bool OAISearchMetric::is_value_Valid() const{
     return d->value_isValid;
 }
 
+QDateTime OAISearchMetric::getValueDateTime() const {
+    Q_D(const OAISearchMetric);
+    if(!d){
+        return {};
+    }
+    return d->value_date_time;
+}
+void OAISearchMetric::setValueDateTime(const QDateTime &value_date_time) {
+    Q_D(OAISearchMetric);
+    Q_ASSERT(d);
+
+    d->value_date_time = value_date_time;
+    d->value_date_time_isSet = true;
+}
+
+bool OAISearchMetric::is_value_date_time_Set() const{
+    Q_D(const OAISearchMetric);
+    if(!d){
+        return false;
+    }
+
+    return d->value_date_time_isSet;
+}
+
+bool OAISearchMetric::is_value_date_time_Valid() const{
+    Q_D(const OAISearchMetric);
+    if(!d){
+        return false;
+    }
+    return d->value_date_time_isValid;
+}
+
 bool OAISearchMetric::isSet() const {
     Q_D(const OAISearchMetric);
     if(!d){
@@ -187,6 +232,11 @@ bool OAISearchMetric::isSet() const {
         }
 
         if (d->value_isSet) {
+            isObjectUpdated = true;
+            break;
+        }
+
+        if (d->value_date_time_isSet) {
             isObjectUpdated = true;
             break;
         }

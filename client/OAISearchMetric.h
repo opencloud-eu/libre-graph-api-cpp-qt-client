@@ -16,7 +16,7 @@
 /*
  * OAISearchMetric.h
  *
- * The result of a metric aggregation, the counterpart of &#x60;buckets&#x60; for aggregations requested with a &#x60;@libre.graph.metricDefinition&#x60;. Absent for terms, range and geohash aggregations. Libregraph extension not present in MS Graph. 
+ * The result of a metric aggregation, the counterpart of &#x60;buckets&#x60; for aggregations requested with a &#x60;@libre.graph.metricDefinition&#x60;. Absent for terms, range and geohash aggregations. Carries neither &#x60;value&#x60; nor &#x60;valueDateTime&#x60; when no match has a value. Libregraph extension not present in MS Graph. 
  */
 
 #ifndef OAISearchMetric_H
@@ -24,6 +24,7 @@
 
 #include <QJsonObject>
 
+#include <QDateTime>
 #include <QString>
 
 #include "OAIEnum.h"
@@ -55,6 +56,11 @@ public:
     void setValue(const double &value);
     bool is_value_Set() const;
     bool is_value_Valid() const;
+
+    QDateTime getValueDateTime() const;
+    void setValueDateTime(const QDateTime &value_date_time);
+    bool is_value_date_time_Set() const;
+    bool is_value_date_time_Valid() const;
 
     virtual bool isSet() const override;
     virtual bool isValid() const override;
